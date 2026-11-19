@@ -1,0 +1,3 @@
+﻿name,tn,fp,fn,tp,accuracy,sensitivity,specificity,precision,f1,roc_auc,average_precision,brier,log_loss,pr_trapezoid
+original,12,0,0,12,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.011766036393776921,0.08721381083393166,1.0
+0.25+0.5p,12,0,0,12,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.08554071541857339,0.34415103925551166,1.0

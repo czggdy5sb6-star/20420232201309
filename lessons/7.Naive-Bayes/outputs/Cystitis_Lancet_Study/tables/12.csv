@@ -1,0 +1,2 @@
+﻿tn,fp,fn,tp,accuracy,sensitivity,specificity,precision,f1,roc_auc,average_precision,brier,log_loss
+12,0,0,12,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.01264120822588853,0.07449229980495913

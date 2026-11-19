@@ -1,0 +1,15 @@
+{
+  "features": [
+    "fever_ge_38",
+    "nausea",
+    "lumbar_pain",
+    "urine_pushing",
+    "micturition_pain",
+    "burning_urethra"
+  ],
+  "target": "bladder_inflammation",
+  "alpha": 1,
+  "threshold": 0.5,
+  "refit": false,
+  "note": "Retrospective reproduction; prior authors already inspected test results"
+}

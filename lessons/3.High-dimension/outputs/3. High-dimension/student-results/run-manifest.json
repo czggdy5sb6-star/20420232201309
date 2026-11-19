@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-13",
+  "python": "3.15.0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "threadpoolctl": "3.7.0"
+  },
+  "real_csv_sha256": "915bce00295ac470f6bd970a4032730a170a080642a5da53ab0bcb0545156f19",
+  "n": 72,
+  "p": 7129,
+  "class_counts": {
+    "ALL": 47,
+    "AML": 25
+  },
+  "nonfinite": 0,
+  "constant_features": 0,
+  "negatives": 147174,
+  "zeros": 1615,
+  "duplicate_feature_rows": 0
+}

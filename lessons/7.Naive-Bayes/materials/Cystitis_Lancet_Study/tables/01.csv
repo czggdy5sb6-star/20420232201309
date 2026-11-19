@@ -1,0 +1,4 @@
+﻿split,n,positive,missing,patterns,duplicates
+train,72,35,0,9,11
+validation,24,12,0,9,1
+test,24,12,0,8,0

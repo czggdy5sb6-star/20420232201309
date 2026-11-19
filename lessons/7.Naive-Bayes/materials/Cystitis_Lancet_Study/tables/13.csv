@@ -1,0 +1,4 @@
+﻿metric,lower,upper,numerator,denominator
+accuracy,0.8620237953250198,1.0,24,24
+sensitivity,0.7575059933447592,1.0,12,12
+specificity,0.7575059933447592,1.0,12,12

@@ -1,0 +1,70 @@
+[
+  {
+    "kind": "figure",
+    "number": 1,
+    "file": "04_split.png",
+    "columns": 1
+  },
+  {
+    "kind": "table",
+    "number": 1,
+    "columns": 2
+  },
+  {
+    "kind": "table",
+    "number": 2,
+    "columns": 2
+  },
+  {
+    "kind": "figure",
+    "number": 2,
+    "file": "06_thresholds.png",
+    "columns": 1
+  },
+  {
+    "kind": "figure",
+    "number": 3,
+    "file": "01_validation.png",
+    "columns": 2
+  },
+  {
+    "kind": "figure",
+    "number": 4,
+    "file": "05_confusion.png",
+    "columns": 1
+  },
+  {
+    "kind": "figure",
+    "number": 5,
+    "file": "09_dependence.png",
+    "columns": 2
+  },
+  {
+    "kind": "table",
+    "number": 3,
+    "columns": 1
+  },
+  {
+    "kind": "figure",
+    "number": 6,
+    "file": "02_robustness.png",
+    "columns": 2
+  },
+  {
+    "kind": "table",
+    "number": 4,
+    "columns": 2
+  },
+  {
+    "kind": "figure",
+    "number": 7,
+    "file": "03_ablation.png",
+    "columns": 2
+  },
+  {
+    "kind": "figure",
+    "number": 8,
+    "file": "08_smoothing.png",
+    "columns": 1
+  }
+]

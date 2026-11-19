@@ -1,0 +1,22 @@
+{
+  "Integration_Explanation.pdf": {
+    "pages": 1,
+    "characters": 745,
+    "empty_pages": []
+  },
+  "Manuscript_Lancet_style.pdf": {
+    "pages": 2,
+    "characters": 5030,
+    "empty_pages": []
+  },
+  "Notebook_All_Experiments_Results.pdf": {
+    "pages": 15,
+    "characters": 19842,
+    "empty_pages": []
+  },
+  "Notebook_Original_Code_Trace.pdf": {
+    "pages": 6,
+    "characters": 14390,
+    "empty_pages": []
+  }
+}

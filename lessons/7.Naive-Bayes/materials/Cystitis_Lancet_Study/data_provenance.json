@@ -1,0 +1,14 @@
+{
+  "files": {
+    "data\\README.md": "5766ea914963e01f7dd4fac214b87621ed588c2bb3e5763f816b71622f173d1a",
+    "data\\raw\\acute+inflammations.zip": "066941c1a8352428f2d800f494581db9616dc4856e4109c98fa3bd1407e4a626",
+    "data\\raw\\early+stage+diabetes+risk+prediction+dataset.zip": "67594c0f11257688b57493798e70737b7156ba37a2e6ac75507ae3a35221a388",
+    "data\\student\\locked-test-features.csv": "94ce3d6e3ece5b6d1fa1519be709dfcdfd2fdbb9eacc4282f9639939c6ec84f4",
+    "data\\student\\train.csv": "6105ca8752f374028bf6d0c94eb006c187616d125af27e46d1096eb9bc5c1935",
+    "data\\student\\validation.csv": "d29091f04a8a2230b8b2fd75b3e2eb25a33db0b5071e148028973526b2b820e1",
+    "data\\teacher\\locked-test-labels.csv": "c4dfbbc229a1f947509755f91e8ac400da2ea0be0910eb8ad43a32b18e192f10",
+    "data\\teacher\\split-manifest.json": "c897d2dfff7cb4b41639c62f7f2417587c24a51e7ceb8ded6dad082705b9321e"
+  },
+  "python": "3.9.10",
+  "only_data_inputs": true
+}

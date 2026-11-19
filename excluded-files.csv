@@ -1,0 +1,547 @@
+﻿source,reason
+2. Data\V3\review\.ipynb_checkpoints\complete_independent_pilot-checkpoint.py,cache/temp/archive
+2. Data\V3\scripts\.ipynb_checkpoints\experiment_helper-checkpoint.py,cache/temp/archive
+2. Data\V3\scripts\.ipynb_checkpoints\render_with_word-checkpoint.py,cache/temp/archive
+2. Data\V3\scripts\.ipynb_checkpoints\verify_sources-checkpoint.py,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\__pycache__\__main__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\__pycache__\__pip-runner__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\cache.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\configuration.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\exceptions.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\main.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\pyproject.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\self_outdated_check.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\__pycache__\wheel_builder.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\build_env\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\build_env\__pycache__\base.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\build_env\__pycache__\installer.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\build_env\__pycache__\noop.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\build_env\__pycache__\venv.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\build_env\__pycache__\virtual.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\autocompletion.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\base_command.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\cmdoptions.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\command_context.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\index_command.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\main.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\main_parser.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\parser.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\progress_bars.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\req_command.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\spinners.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\cli\__pycache__\status_codes.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\cache.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\check.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\completion.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\configuration.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\debug.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\download.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\freeze.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\hash.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\help.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\index.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\inspect.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\install.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\list.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\lock.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\search.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\show.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\uninstall.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\commands\__pycache__\wheel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\distributions\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\distributions\__pycache__\base.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\distributions\__pycache__\installed.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\distributions\__pycache__\sdist.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\distributions\__pycache__\wheel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\index\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\index\__pycache__\collector.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\index\__pycache__\package_finder.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\index\__pycache__\sources.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\locations\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\locations\__pycache__\_distutils.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\locations\__pycache__\_sysconfig.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\locations\__pycache__\base.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\__pycache__\_json.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\__pycache__\base.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\__pycache__\pkg_resources.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\importlib\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\importlib\__pycache__\_compat.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\importlib\__pycache__\_dists.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\metadata\importlib\__pycache__\_envs.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\candidate.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\direct_url.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\format_control.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\index.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\installation_report.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\link.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\release_control.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\scheme.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\search_scope.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\selection_prefs.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\target_python.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\models\__pycache__\wheel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\auth.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\cache.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\download.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\lazy_wheel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\session.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\utils.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\network\__pycache__\xmlrpc.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\__pycache__\check.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\__pycache__\freeze.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\__pycache__\prepare.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\build\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\build\__pycache__\build_tracker.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\build\__pycache__\metadata.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\build\__pycache__\metadata_editable.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\build\__pycache__\wheel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\build\__pycache__\wheel_editable.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\install\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\operations\install\__pycache__\wheel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\constructors.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\pep723.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\req_dependency_group.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\req_file.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\req_install.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\req_set.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\req\__pycache__\req_uninstall.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\__pycache__\base.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\legacy\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\legacy\__pycache__\resolver.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\base.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\candidates.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\factory.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\found_candidates.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\provider.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\reporter.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\requirements.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__\resolver.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\_jaraco_text.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\_log.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\appdirs.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\compat.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\compatibility_tags.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\datetime.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\deprecation.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\direct_url_helpers.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\egg_link.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\entrypoints.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\filesystem.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\filetypes.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\glibc.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\hashes.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\logging.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\misc.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\packaging.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\pylock.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\retry.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\subprocess.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\temp_dir.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\unpacking.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\urls.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\virtualenv.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\utils\__pycache__\wheel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\vcs\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\vcs\__pycache__\bazaar.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\vcs\__pycache__\git.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\vcs\__pycache__\mercurial.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\vcs\__pycache__\subversion.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_internal\vcs\__pycache__\versioncontrol.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\_cmd.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\adapter.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\cache.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\controller.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\filewrapper.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\heuristics.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\serialize.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__\wrapper.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\caches\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\caches\__pycache__\file_cache.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\cachecontrol\caches\__pycache__\redis_cache.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\certifi\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\certifi\__pycache__\__main__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\certifi\__pycache__\core.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distlib\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distlib\__pycache__\compat.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distlib\__pycache__\resources.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distlib\__pycache__\scripts.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distlib\__pycache__\util.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distro\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distro\__pycache__\__main__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\distro\__pycache__\distro.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\__main__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\cli.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\codec.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\compat.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\core.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\idnadata.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\intranges.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\package_data.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__\uts46data.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\msgpack\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\msgpack\__pycache__\exceptions.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\msgpack\__pycache__\ext.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\msgpack\__pycache__\fallback.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\_elffile.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\_manylinux.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\_musllinux.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\_parser.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\_structures.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\_tokenizer.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\dependency_groups.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\direct_url.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\errors.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\markers.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\metadata.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\pylock.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\requirements.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\specifiers.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\tags.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\utils.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__\version.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\licenses\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\packaging\licenses\__pycache__\_spdx.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pkg_resources\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\__main__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\_xdg.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\android.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\api.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\macos.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\unix.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\version.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__\windows.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\__main__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\console.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\filter.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\formatter.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\lexer.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\modeline.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\plugin.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\regexopt.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\scanner.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\sphinxext.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\style.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\token.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\unistring.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__\util.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\filters\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\formatters\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\formatters\__pycache__\_mapping.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\lexers\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\lexers\__pycache__\_mapping.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\lexers\__pycache__\python.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\styles\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pygments\styles\__pycache__\_mapping.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\__pycache__\_impl.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\__pycache__\_in_process.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\__version__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\_internal_utils.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\_types.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\adapters.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\api.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\auth.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\certs.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\compat.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\cookies.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\exceptions.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\help.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\hooks.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\models.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\packages.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\sessions.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\status_codes.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\structures.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__\utils.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\__pycache__\providers.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\__pycache__\reporters.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\__pycache__\structs.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__\abstract.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__\criterion.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__\exceptions.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__\resolution.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\__main__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_cell_widths.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_emoji_codes.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_emoji_replace.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_export_format.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_extension.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_fileno.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_inspect.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_log_render.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_loop.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_null_file.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_palettes.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_pick.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_ratio.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_spinners.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_stack.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_timer.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_win32_console.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_windows.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_windows_renderer.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\_wrap.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\abc.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\align.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\ansi.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\bar.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\box.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\cells.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\color.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\color_triplet.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\columns.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\console.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\constrain.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\containers.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\control.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\default_styles.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\diagnose.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\emoji.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\errors.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\file_proxy.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\filesize.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\highlighter.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\json.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\jupyter.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\layout.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\live.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\live_render.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\logging.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\markup.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\measure.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\padding.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\pager.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\palette.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\panel.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\pretty.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\progress.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\progress_bar.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\prompt.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\protocol.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\region.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\repr.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\rule.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\scope.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\screen.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\segment.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\spinner.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\status.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\style.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\styled.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\syntax.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\table.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\terminal_theme.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\text.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\theme.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\themes.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\traceback.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__\tree.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\tomli\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\tomli\__pycache__\_parser.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\tomli\__pycache__\_re.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\tomli\__pycache__\_types.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\tomli_w\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\tomli_w\__pycache__\_writer.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\truststore\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\truststore\__pycache__\_api.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\truststore\__pycache__\_macos.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\truststore\__pycache__\_openssl.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\truststore\__pycache__\_ssl_constants.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\truststore\__pycache__\_windows.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\_base_connection.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\_collections.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\_request_methods.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\_version.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\connection.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\connectionpool.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\exceptions.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\fields.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\filepost.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\poolmanager.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__\response.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\__pycache__\pyopenssl.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\__pycache__\socks.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\emscripten\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\emscripten\__pycache__\connection.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\emscripten\__pycache__\fetch.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\emscripten\__pycache__\request.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\emscripten\__pycache__\response.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\http2\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\http2\__pycache__\connection.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\http2\__pycache__\probe.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\__init__.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\connection.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\proxy.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\request.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\response.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\retry.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\ssl_.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\ssl_match_hostname.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\ssltransport.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\timeout.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\url.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\util.cpython-315.pyc,cache/temp/archive
+3.High-dimension\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__\wait.cpython-315.pyc,cache/temp/archive
+3.High-dimension\3. High-dimension\scripts\__pycache__\experiments.cpython-314.pyc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\scripts\__pycache__\course_design.cpython-314.pyc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\scripts\__pycache__\pbl-high-dimension-reduction-build.cpython-314.pyc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_cosine-1966.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_cosine-1966.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_cosine-1966.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_cosine_with_norms-2063.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_cosine_with_norms-2063.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_dot-2017.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_dot-2017.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_dot-2017.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_dot_with_norms-2164.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_alternative_dot_with_norms-2164.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_direct_cosine-2091.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_direct_cosine-2091.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_direct_cosine-2091.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_direct_cosine_with_norms-2132.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\distances.quantized_int8_direct_cosine_with_norms-2132.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.angular_bitpacked_random_projection_split-182.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.angular_bitpacked_random_projection_split-182.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.angular_hub_split-962.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.angular_hub_split-962.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.angular_random_projection_split-49.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.angular_random_projection_split-49.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.binary_search-697.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.binary_search-697.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.bit_hub_split-1984.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.bit_hub_split-1984.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.compute_global_degrees-718.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.compute_global_degrees-718.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.euclidean_hub_split-818.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.euclidean_hub_split-818.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.euclidean_random_projection_split-312.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.euclidean_random_projection_split-312.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.get_top_k_hub_indices-754.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.get_top_k_hub_indices-754.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.get_top_k_hub_indices_bit-1943.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.get_top_k_hub_indices_bit-1943.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_angular_tree-2347.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_angular_tree-2347.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_bit_hub_tree_recursive-2123.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_bit_hub_tree_recursive-2123.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_bit_tree-2423.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_bit_tree-2423.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_euclidean_tree-2271.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_euclidean_tree-2271.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_hub_angular_tree-1203.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_hub_angular_tree-1203.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_hub_euclidean_tree-1101.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.make_hub_euclidean_tree-1101.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.search_flat_bit_tree-2870.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.search_flat_bit_tree-2870.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.search_flat_bit_tree-2870.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.search_flat_tree-2843.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.search_flat_tree-2843.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.search_flat_tree-2843.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.select_side-2772.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.select_side-2772.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.select_side-2772.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.select_side_bit-2807.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.select_side_bit-2807.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\rp_trees.select_side_bit-2807.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.check_and_mark_visited-398.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.check_and_mark_visited-398.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.checked_flagged_heap_push-539.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.checked_flagged_heap_push-539.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.checked_heap_push-469.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.checked_heap_push-469.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.has_been_visited-383.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.has_been_visited-383.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.make_heap-190.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.make_heap-190.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.mark_visited-390.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.mark_visited-390.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.norm-120.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.norm-120.py314.2.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.norm-120.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.seed-49.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.seed-49.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.simple_heap_push-412.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.simple_heap_push-412.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.tau_rand-103.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.tau_rand-103.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.tau_rand_int-55.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\pynndescent_0eb80bbb8e585e28daf654a233c4a7516e1cfec4\utils.tau_rand_int-55.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\umap_2f14b6974375b73a4a639147f86e8c53281d2335\layouts.rdist-31.py314.1.nbc,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package\review\numba-cache\umap_2f14b6974375b73a4a639147f86e8c53281d2335\layouts.rdist-31.py314.nbi,cache/temp/archive
+4. Dimension-reduction\4. Dimension-reduction\student-package-class3.zip,cache/temp/archive
+5. Hypothesis test(1)\.mplconfig\fontlist-v330.json,cache/temp/archive
+5. Hypothesis test(1)\__pycache__\analysis_golub_article.cpython-39.pyc,cache/temp/archive
+5. Hypothesis test(1)\__pycache__\build_golub_manuscript.cpython-39.pyc,cache/temp/archive
+5. Hypothesis test(1)\__pycache__\lancet_table_design.cpython-39.pyc,cache/temp/archive
+5. Hypothesis test(1)\__pycache__\reproduce_original_notebook.cpython-39.pyc,cache/temp/archive
+5. Hypothesis test(1)\__pycache__\生成图表与Word.cpython-39.pyc,cache/temp/archive
+5. Hypothesis test(1)\TheLancet.com_20261104 (1).zip,cache/temp/archive
+5. Hypothesis test(1)\TheLancet.com_20261104 (2).zip,cache/temp/archive
+5. Hypothesis test(1)\TheLancet.com_20261104.zip,cache/temp/archive
+5. Hypothesis test(1)\TheLancet.com_20261104（3）.zip,cache/temp/archive
+7.Naive-Bayes\.mplconfig\fontlist-v330.json,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\data\raw\acute+inflammations.zip,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\data\raw\early+stage+diabetes+risk+prediction+dataset.zip,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\notebook\.ipynb_checkpoints\pbl-machine-learning-basics-naive-bayes-lab-checkpoint.ipynb,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\notebook\.ipynb_checkpoints\pbl-machine-learning-basics-naive-bayes-lab-student-checkpoint.ipynb,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\planning\source-data\acute-inflammations.zip,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789634799596907600_8E29BAF4-6CC3-4118-8D0F-CF72CCECE55D.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789634831453136400_2010B2BB-F67D-4009-8262-884F67139B84.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789634856071879600_010C8989-D9AD-4D0A-8745-BDE9DF60AFF9.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789634979153726900_51677A28-A86F-4C22-B1B2-1299C90EE2A5.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789635057230725400_852C4854-AB90-4535-986C-042D9245861C.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789635224664546600_6E4284E9-C7C4-4AD1-8850-93DA699A78C7.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789636834637707300_0A8A38DC-A883-4A7B-A0AF-92CB1D622859.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789636949043112100_4631E490-905F-4C8D-AC46-F4B750CE96E6.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789637486138561900_8AB78616-B696-4BB8-A154-F9DC3B096CE6.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789637565239996200_D18F7F7F-5FCB-4DB2-AD2F-6C86C80F02A3.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Additional\Additional1789637565240229000_D18F7F7F-5FCB-4DB2-AD2F-6C86C80F02A3.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789634799596062000_8E29BAF4-6CC3-4118-8D0F-CF72CCECE55D.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789634831447611500_2010B2BB-F67D-4009-8262-884F67139B84.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789634856070585700_010C8989-D9AD-4D0A-8745-BDE9DF60AFF9.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789634979152377600_51677A28-A86F-4C22-B1B2-1299C90EE2A5.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789635057229603900_852C4854-AB90-4535-986C-042D9245861C.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789635224662835800_6E4284E9-C7C4-4AD1-8850-93DA699A78C7.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789636834635270800_0A8A38DC-A883-4A7B-A0AF-92CB1D622859.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789636949040662900_4631E490-905F-4C8D-AC46-F4B750CE96E6.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789637486133569900_8AB78616-B696-4BB8-A154-F9DC3B096CE6.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789637565237576200_D18F7F7F-5FCB-4DB2-AD2F-6C86C80F02A3.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\Diagnostics\WINWORD\Primary1789637565237799800_D18F7F7F-5FCB-4DB2-AD2F-6C86C80F02A3.log,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\gen_py\3.14\__init__.py,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\review\runtime-work\gen_py\3.14\dicts.dat,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\scripts\__pycache__\lab_utils.cpython-39.pyc,cache/temp/archive
+7.Naive-Bayes\7. Naive-Bayes\scripts\__pycache__\pbl-machine-learning-basics-naive-bayes-build.cpython-314.pyc,cache/temp/archive
+7.Naive-Bayes\Cystitis_Lancet_Study\.mplconfig\fontlist-v330.json,cache/temp/archive
+7.Naive-Bayes\Cystitis_Lancet_Study\~$翼 第七次作业.docx,cache/temp/archive
+2. Data.zip,root archive; extracted lesson retained
+3.High-dimension.zip,root archive; extracted lesson retained
+4. Dimension-reduction.zip,root archive; extracted lesson retained
+5. Hypothesis test(1).zip,root archive; extracted lesson retained
+6. multiple-test.zip,root archive; extracted lesson retained
+6.Naive-Bayes.zip,root archive; extracted lesson retained

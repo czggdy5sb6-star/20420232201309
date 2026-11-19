@@ -1,0 +1,17 @@
+{
+  "shape": [
+    72,
+    7132
+  ],
+  "sha256": "915bce00295ac470f6bd970a4032730a170a080642a5da53ab0bcb0545156f19",
+  "split_diagnosis": {
+    "ALL": {
+      "test": 20,
+      "train": 27
+    },
+    "AML": {
+      "test": 14,
+      "train": 11
+    }
+  }
+}
