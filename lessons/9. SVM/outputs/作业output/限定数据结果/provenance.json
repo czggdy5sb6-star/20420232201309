@@ -1,0 +1,31 @@
+{
+  "archive_sha256": "899ed1d137ceb4c36d59fa35f3cbab39ec3b78fd3ca1fdaf2fae155459c1372f",
+  "split_seed": 9,
+  "split_source": "data/student teaching manifests",
+  "features": [
+    "pelvic_incidence",
+    "degree_spondylolisthesis"
+  ],
+  "configurations": {
+    "linear": [
+      "linear",
+      1.0,
+      0.1
+    ],
+    "rbf": [
+      "rbf",
+      10.0,
+      10.0
+    ],
+    "poly": [
+      "poly",
+      1.0,
+      0.1
+    ]
+  },
+  "selected": "rbf",
+  "score_delta": {
+    "False": 1.5376598755511461,
+    "True": 1.7763568394002505e-14
+  }
+}

@@ -13,6 +13,7 @@
 | [6. multiple-test](lessons/6.%20multiple-test/README.md) | [张振翼 第六章多重检验校正.pdf](lessons/6.%20multiple-test/%E4%BD%9C%E4%B8%9A/%E5%BC%A0%E6%8C%AF%E7%BF%BC%20%E7%AC%AC%E5%85%AD%E7%AB%A0%E5%A4%9A%E9%87%8D%E6%A3%80%E9%AA%8C%E6%A0%A1%E6%AD%A3.pdf) | [参考文献与中间报告](lessons/6.%20multiple-test/report/README.md) |
 | [7.Naive-Bayes](lessons/7.Naive-Bayes/README.md) | [张振翼 第七次作业.docx](lessons/7.Naive-Bayes/%E4%BD%9C%E4%B8%9A/%E5%BC%A0%E6%8C%AF%E7%BF%BC%20%E7%AC%AC%E4%B8%83%E6%AC%A1%E4%BD%9C%E4%B8%9A.docx) | [参考文献与中间报告](lessons/7.Naive-Bayes/report/README.md) |
 | [8. Linear-models](lessons/8.%20Linear-models/README.md) | [LDA与Logistic_论文式正文.docx](lessons/8.%20Linear-models/%E4%BD%9C%E4%B8%9A/LDA%E4%B8%8ELogistic_%E8%AE%BA%E6%96%87%E5%BC%8F%E6%AD%A3%E6%96%87.docx)<br>[LDA与Logistic_论文式正文.html](lessons/8.%20Linear-models/%E4%BD%9C%E4%B8%9A/LDA%E4%B8%8ELogistic_%E8%AE%BA%E6%96%87%E5%BC%8F%E6%AD%A3%E6%96%87.html) | [参考文献与中间报告](lessons/8.%20Linear-models/report/README.md) |
+| [9. SVM](lessons/9.%20SVM/README.md) | [张振翼第9次作业.docx](lessons/9.%20SVM/%E4%BD%9C%E4%B8%9A/%E5%BC%A0%E6%8C%AF%E7%BF%BC%E7%AC%AC9%E6%AC%A1%E4%BD%9C%E4%B8%9A.docx) | [参考文献与中间报告](lessons/9.%20SVM/report/README.md) |
 
 ## 目录用途
 
@@ -34,3 +35,5 @@
 本轮仅按现有文件更新导航及用途说明。重新运行分析、核验结论证据链、真实阶段提交、同伴复现及修订、GitHub 仓库链接与三分钟展示，应按实际进度完成。
 
 第八课新增复制文件的校验及排除记录分别见 [第八课文件校验清单](lessons/8.%20Linear-models/file-manifest.csv) 和 [第八课排除清单](lessons/8.%20Linear-models/excluded-files.csv)。
+
+第九课新增文件的复制校验与排除记录见 [第九课文件校验清单](lessons/9.%20SVM/file-manifest.csv) 和 [第九课排除清单](lessons/9.%20SVM/excluded-files.csv)。

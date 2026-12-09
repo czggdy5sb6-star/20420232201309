@@ -1,0 +1,50 @@
+{
+  "n_train": 186,
+  "n_validation": 62,
+  "features": [
+    "pelvic_incidence",
+    "degree_spondylolisthesis"
+  ],
+  "geometry_w": [
+    0.7286852427151724,
+    0.7492279528445728
+  ],
+  "geometry_b": -0.020002722800898765,
+  "geometry_half_width": 0.9568065093953658,
+  "subset_ids": [
+    "V213",
+    "V215",
+    "V216",
+    "V217",
+    "V061",
+    "V068",
+    "V072",
+    "V073"
+  ],
+  "scale_score_change": {
+    "False": 1.5376598755511461,
+    "True": 1.7763568394002505e-14
+  },
+  "validation_configs": {
+    "linear": [
+      "linear",
+      1.0,
+      0.1
+    ],
+    "rbf": [
+      "rbf",
+      10.0,
+      10.0
+    ]
+  },
+  "missing_train": 0,
+  "linear_only_min_hinge": 0.3986915564564516,
+  "checks": {
+    "geometry_separates": true,
+    "fixed_scaler_delete_non_sv": true,
+    "delete_sv_changes_solution": true,
+    "scaled_units_invariant": true,
+    "counterfactual_infeasible": true,
+    "test_guard_closed": true
+  }
+}
